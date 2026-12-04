@@ -1,0 +1,4 @@
+# npm run setup creates .dev.vars with a fresh local MFA encryption key.
+# Only add credentials for your own local test environment here.
+# TASKMON_TURNSTILE_SITE_KEY=
+# TASKMON_TURNSTILE_SECRET=
