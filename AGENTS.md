@@ -1,6 +1,6 @@
 # Working on Taskmon
 
-Taskmon is a standalone Cloudflare Workers application with a plain JavaScript frontend and D1 storage. Read README.md and docs/SETUP.md before making changes.
+Taskmon is a standalone Cloudflare Workers application with a plain JavaScript frontend and D1 storage. Read README.md and docs/SETUP.md before making changes. For PC or NAS execution, also read docs/LOCAL_INSTALL.md.
 
 ## Repository map
 
@@ -11,6 +11,7 @@ Taskmon is a standalone Cloudflare Workers application with a plain JavaScript f
 - src/mfa.js handles TOTP, recovery codes and encrypted authenticator storage.
 - migrations/ contains ordered SQL migrations applied by Wrangler.
 - scripts/ contains setup, build and private SQL-user tooling.
+- compose.local.yaml runs the private local runtime on PCs or NAS devices with Docker. It binds the host port to loopback.
 - tests/ uses node:test and node:sqlite.
 
 The public path is /taskmon/. Preserve it unless the user explicitly requests a coordinated routing change. Public assets and API requests must retain the origin guard in src/worker.js.

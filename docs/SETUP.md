@@ -13,6 +13,8 @@ The app is served at `/taskmon/`. Configure an origin such as `https://your-work
 
 ## Start locally
 
+For OS-specific PC instructions, Docker on a NAS, persistence and SSH access, read [LOCAL_INSTALL.md](LOCAL_INSTALL.md). The steps below are the shorter native-PC workflow.
+
 ### 1. Install and initialize
 
 ```sh

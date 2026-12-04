@@ -11,7 +11,7 @@ Drag tasks between sections, break them into subtasks, discuss progress and keep
 [![Database D1](https://img.shields.io/badge/database-D1%20SQLite-0d426f.svg)](https://developers.cloudflare.com/d1/)
 [![Interface languages](https://img.shields.io/badge/interface-ES%20%C2%B7%20EN%20%C2%B7%20DE%20%C2%B7%20FR-0d426f.svg)](#make-it-your-workspace)
 
-[Try it locally](#run-it-locally) · [Deployment guide](docs/SETUP.md) · [Contributing](CONTRIBUTING.md) · [AI agent guide](AGENTS.md)
+[Try it locally](#run-it-locally) · [PC & NAS installation](docs/LOCAL_INSTALL.md) · [Cloudflare deployment](docs/SETUP.md#deploy-to-cloudflare) · [Contributing](CONTRIBUTING.md) · [AI agent guide](AGENTS.md)
 
 </div>
 
@@ -67,6 +67,10 @@ Custom board, section and task text keeps its original language when the interfa
 
 ## Run it locally
 
+For complete Windows, Linux, macOS and NAS instructions, use the [PC and NAS installation guide](docs/LOCAL_INSTALL.md). It includes Docker Compose, persistence, backups and SSH access from another computer.
+
+The local workflow uses Wrangler’s development runtime. The production deployment described below runs on Cloudflare.
+
 You need **Node.js 24 or newer** and npm. The local environment uses Wrangler and a local SQLite-backed D1 database.
 
 ```sh
@@ -98,6 +102,8 @@ The [setup guide](docs/SETUP.md) walks through every step, explains generated fi
 5. Run the deployment checks and deploy.
 
 Follow the complete [Cloudflare deployment instructions](docs/SETUP.md#deploy-to-cloudflare). This repository contains an example configuration, an empty schema and synthetic test fixtures. It supplies no operational account, password or production database.
+
+A fresh install has no seeded accounts or tasks. Create your own administrator, then add your users. See the [published-data review](docs/DATA_REVIEW.md).
 
 The default application path is **/taskmon/**. The standalone Worker redirects its root URL to this path.
 

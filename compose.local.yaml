@@ -1,0 +1,22 @@
+# Private local runtime for PCs and NAS devices with Docker Compose.
+# Follow docs/LOCAL_INSTALL.md before starting the service.
+services:
+  taskmon:
+    image: node:24-bookworm
+    init: true
+    working_dir: /workspace
+    environment:
+      WRANGLER_SEND_METRICS: "false"
+    ports:
+      - "127.0.0.1:8787:8787"
+    volumes:
+      - type: bind
+        source: .
+        target: /workspace
+      - type: volume
+        source: taskmon_node_modules
+        target: /workspace/node_modules
+    command: ["npm", "run", "dev", "--", "--ip", "0.0.0.0", "--port", "8787"]
+
+volumes:
+  taskmon_node_modules:
