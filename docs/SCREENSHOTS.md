@@ -1,17 +1,21 @@
 # README screenshots
 
-Use demonstration users and fictional content. Remove real names, email addresses, project names, comments, recovery codes and any browser UI that identifies a private account.
+The README uses the following supplied screenshots.
 
-Please provide these three images.
-
-| Suggested filename | View to show |
+| File | View |
 | --- | --- |
-| board-dark.png | A desktop board in dark mode with three or four sections, several tasks and the summary visible |
-| task-detail.png | An open task with a formatted description, a few subtasks and fictional comments |
-| mobile-list.png | The mobile list view with a few tasks visible |
+| screenshots/board-dark.png | Desktop board with summary and Kanban sections |
+| screenshots/task-detail.png | Task editor with subtasks, formatting controls and task options |
+| screenshots/mobile-navigation.png | Mobile board navigation |
 
-A width of roughly 1400–1800 pixels works well for desktop images. A normal phone screenshot is enough for the mobile view. PNG is preferred.
+The mobile screenshot shows the navigation menu. It does not illustrate the mobile task list.
 
-Put approved images in docs/screenshots/. Then add image links under the Screenshots section in README.md. Only add the links once the image files exist.
+## Updating the images
 
-The in-app camera button captures the summary and current board view. A browser screenshot is better for showing the account controls and navigation.
+Keep replacement images in docs/screenshots/ and update the relative paths and alt text in README.md when filenames change.
+
+Use fictional content or obscure private names and project information before adding a screenshot. Exclude email addresses, account identifiers, recovery codes, browser profiles and credentials. Check image metadata as well as visible content.
+
+Desktop PNGs around 1400–1800 pixels wide usually read well. Full-resolution captures can also be used. Keep the source aspect ratio when displaying them.
+
+The in-app camera button captures the summary and current board view. A browser screenshot can include navigation and account controls.

@@ -54,11 +54,16 @@ Taskmon includes optional authenticator-app MFA with recovery codes, password ha
 
 ## Screenshots
 
-Screenshots will be added to this section. The [screenshot guide](docs/SCREENSHOTS.md) describes the three views and suggested filenames.
+**Desktop board** — summary cards, board sections, task search and personal navigation in dark mode.
 
-<!-- Add approved screenshots here after the files exist.
-Use only demonstration accounts and fictional task content.
--->
+![Taskmon desktop board in dark mode with task summary and Kanban sections](docs/screenshots/board-dark.png)
+
+| Task details | Mobile navigation |
+| --- | --- |
+| <img src="docs/screenshots/task-detail.png" width="720" alt="Task editor with rich-text controls, subtasks, assignees and section selection"> | <img src="docs/screenshots/mobile-navigation.png" width="260" alt="Taskmon mobile navigation with shared boards and personal tasks"> |
+| Edit task content, manage subtasks and choose a section, priority or due date. | Switch boards and open your personal tasks from the mobile menu. |
+
+Custom board, section and task text keeps its original language when the interface language changes.
 
 ## Run it locally
 
